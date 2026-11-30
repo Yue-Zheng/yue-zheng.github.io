@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 328">
+  <defs>
+    <pattern id="dot-field" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#191919" opacity=".5"/>
+    </pattern>
+    <pattern id="pixel-field" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 0h3v3H0zM3 3h3v3H3z" fill="#191919"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="19" y="19" width="362" height="290"/>
+    </clipPath>
+  </defs>
+  <path fill="#F1A6C8" d="M0 0h400v328H0z"/>
+  <g clip-path="url(#frame)">
+    <path fill="url(#dot-field)" d="M19 19h362v290H19z"/>
+    <path fill="url(#pixel-field)" opacity=".3" d="M19 271h362v38H19z"/>
+    <g fill="none" stroke="#191919" opacity=".6">
+      <circle cx="200" cy="148" r="100"/>
+      <circle cx="200" cy="148" r="117" stroke-dasharray="2 5"/>
+      <path d="M28 148h344M200 26v276" stroke-dasharray="5 6"/>
+    </g>
+    <path fill="#191919" d="M178 73h44v8h15v12h10v15h6v46h-6v17h-10v12h-15v8h-44v-8h-15v-12h-10v-17h-6v-46h6V93h10V81h15z"/>
+    <path fill="#191919" d="M165 205h70v6h26v9h21v11h17v15h13v16h9v22h5v25H74v-25h5v-22h9v-16h13v-15h17v-11h21v-9h26z"/>
+  </g>
+  <g stroke="#191919" fill="none" shape-rendering="crispEdges">
+    <path d="M19 42V19h23m316 0h23v23m0 244v23h-23m-316 0H19v-23"/>
+    <path d="M35 31v8m-4-4h8m322 0h8m-4-4v8M31 293h8m-4-4v8m326-4h8m-4-4v8"/>
+    <path d="M13 148h14m346 0h14M200 13v14m0 274v14"/>
+  </g>
+</svg>
